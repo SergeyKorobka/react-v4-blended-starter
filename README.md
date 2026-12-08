@@ -35,13 +35,12 @@ npm run build
 
 Стартові файли застосунку пошуку фотографій через Pexels API. Опис завдання — у ТЗ заняття.
 
-1. Один учасник команди отримує API-ключ на [pexels.com/api](https://www.pexels.com/api/) і ділиться ним з рештою команди.
-2. Скопіюй файл `.env.example` у `.env` і впиши в нього ключ:
+1. Скопіюй файл `.env.example` у `.env` і впиши в нього API-ключ Pexels з ТЗ заняття. Отримувати власний ключ не потрібно: усі використовують ключ з ТЗ.
 
    ```bash
-   VITE_PEXELS_API_KEY=ключ_команди
+   VITE_PEXELS_API_KEY=ключ_з_ТЗ
    ```
 
    Файл `.env` Git ігнорує, тому ключ не потрапить у репозиторій. Тип змінної вже описано в `src/vite-env.d.ts`.
 
-3. Функція запиту `getPhotos` вже є в `src/services/photos.ts`. Доповни тип `Photo` у `src/types/photo.ts`.
+2. Функція запиту `getPhotos` вже є в `src/services/photos.ts`. Доповни тип `Photo` у `src/types/photo.ts`.
