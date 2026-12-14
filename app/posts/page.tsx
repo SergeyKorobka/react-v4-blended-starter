@@ -8,9 +8,10 @@ import styles from "./page.module.css";
 // PostsContent стоїть усередині <Suspense> з fallback:
 // <MessagePanel text="Loading…" role="status" /> (див. ТЗ)
 
-// TODO: PostsContent читає search і category через getSearchParam,
+// TODO: PostsContent читає search, category і page через getSearchParam,
 // робить запити getPosts і getCategories в одному Promise.all і рендерить
-// SearchBox, CategoryFilter і PostList або порожній стан (див. ТЗ)
+// SearchBox, CategoryFilter і PostList або порожній стан, а під списком —
+// Pagination, коли сторінок більше ніж одна (див. ТЗ)
 
 export default function PostsPage() {
   return (

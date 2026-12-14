@@ -10,7 +10,8 @@ type CategoryFilterProps = {
 
 // TODO: значення селекта бери з параметра адреси category через useQueryState
 // з nuqs (parseAsString.withDefault(""), shallow: false) і записуй його
-// під час зміни селекта, без debounce (див. ТЗ)
+// під час зміни селекта, без debounce. Новий фільтр прибирає page
+// з адреси через setPage(null) (див. ТЗ)
 
 export function CategoryFilter({ categories }: CategoryFilterProps) {
   const id = useId();

@@ -6,7 +6,8 @@ import styles from "./SearchBox.module.css";
 
 // TODO: зроби поле керованим через useQueryState з nuqs:
 // параметр search, parseAsString.withDefault("") і shallow: false;
-// адреса оновлюється з limitUrlUpdates: debounce(300) (див. ТЗ)
+// адреса оновлюється з limitUrlUpdates: debounce(300).
+// Новий пошук прибирає page з адреси: setPage(null) з тим самим debounce (див. ТЗ)
 
 export function SearchBox() {
   const id = useId();
