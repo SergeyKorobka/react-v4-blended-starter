@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ChevronLeft } from "lucide-react";
+import { ChevronLeft, Pencil } from "lucide-react";
 import type { Post } from "@/types/post";
+import { DeleteButton } from "@/components/DeleteButton/DeleteButton";
 import styles from "./PostDetails.module.css";
 
 type PostDetailsProps = {
@@ -18,7 +19,15 @@ export function PostDetails({ post }: PostDetailsProps) {
         <span className={styles.category}>{post.category}</span>
         <h1>{post.title}</h1>
         <p className={styles.body}>{post.body}</p>
-        {/* Додаткове завдання: посилання Edit і DeleteButton */}
+        {/* Додаткове завдання: Edit веде на /posts/<id>/edit,
+            DeleteButton отримує id поста */}
+        <div className={styles.actions}>
+          <Link className="button buttonSecondary" href="">
+            <Pencil size={18} aria-hidden />
+            Edit
+          </Link>
+          <DeleteButton />
+        </div>
       </article>
     </div>
   );
