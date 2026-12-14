@@ -39,3 +39,7 @@ npm run build
 2. В окремому терміналі запусти сервер командою `npx json-server db.json`. Пости лежать у файлі `db.json`, і новий пост теж запишеться туди.
 3. Тип `Post` уже описано в `src/types/post.ts`, а функція `fetchPosts` уже є в `src/services/posts.ts`. Функцію `createPost` пишеш ти.
 4. Бібліотеки `react-hook-form`, `zod`, `@hookform/resolvers`, `usehooks-ts` і `json-server` уже встановлені.
+
+### Додаткове завдання
+
+Редагування й видалення поста. Компонент `Modal` уже готовий (його ти робив на занятті 2), розмітка й стилі форми `EditPostForm` і стилі кнопок-іконок у `PostList` теж є. Функції `updatePost` і `deletePost` у `src/services/posts.ts` пишеш ти.
