@@ -39,7 +39,7 @@ npm run build
 
 1. Скопіюй файл `.env.example` у `.env.local` і впиши ключі `API_LAYER_API_KEY` і `OPENCAGE_API_KEY` з ТЗ.
 2. Запусти застосунок командою `npm run dev`.
-3. Типи вже описано в `types/currency.ts`, функції запитів до Exchange Rates Data API і OpenCage — у `services/`, дія `getBaseCurrencyAction` — в `actions/currency.ts`. Ключі читає тільки сервер, тому запити до API роблять серверні компоненти й Server Actions.
+3. Типи вже описано в `types/currency.ts`, функції запитів до Exchange Rates Data API і OpenCage — у `services/`, дія `getBaseCurrencyAction` — в `actions/currency.ts`. Для конвертації є готова функція `convertCurrency({ amount, from, to })`: ендпоінт `/convert` на безкоштовному тарифі apilayer недоступний, тому вона рахує результат за кешованими курсами з `getLatestRates`. Ключі читає тільки сервер, тому запити до API роблять серверні компоненти й Server Actions.
 4. Бібліотеки `nuqs`, `react-hook-form`, `zod`, `@hookform/resolvers` і `usehooks-ts` уже встановлені.
 
 Коли сторінка `/rates` отримуватиме курси, Next.js під час збірки запитає їх в API. Тому перед `npm run build` у `.env.local` має бути ключ `API_LAYER_API_KEY`.
