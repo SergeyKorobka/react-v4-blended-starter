@@ -30,3 +30,16 @@ npm run build
 ```
 
 Обидві команди мають виконатися без помилок.
+
+## Заняття 5 — конвертер валют на Next.js
+
+Стартові файли застосунку для конвертації валют: головна сторінка з конвертером і сторінка `/rates` з курсами відносно базової валюти, яку застосунок визначає за геолокацією. Опис завдання — у ТЗ заняття.
+
+У цій гілці шаблон Vite замінено проєктом Next.js з тими самими налаштуваннями, що й у шаблоні курсу: App Router, Cache Components, ESLint, `.prettierrc`. Папки `src/` немає: `app/`, `components/`, `services/` та інші лежать у корені, аліас `@/` веде в корінь проєкту.
+
+1. Скопіюй файл `.env.example` у `.env.local` і впиши ключі `API_LAYER_API_KEY` і `OPENCAGE_API_KEY` з ТЗ.
+2. Запусти застосунок командою `npm run dev`.
+3. Типи вже описано в `types/currency.ts`, функції запитів до Exchange Rates Data API і OpenCage — у `services/`, дія `getBaseCurrencyAction` — в `actions/currency.ts`. Ключі читає тільки сервер, тому запити до API роблять серверні компоненти й Server Actions.
+4. Бібліотеки `nuqs`, `react-hook-form`, `zod`, `@hookform/resolvers` і `usehooks-ts` уже встановлені.
+
+Коли сторінка `/rates` отримуватиме курси, Next.js під час збірки запитає їх в API. Тому перед `npm run build` у `.env.local` має бути ключ `API_LAYER_API_KEY`.
