@@ -30,3 +30,12 @@ npm run build
 ```
 
 Обидві команди мають виконатися без помилок.
+
+## Заняття 3 — пости з React Hook Form
+
+Стартові файли застосунку постів: список з json-server і форма створення поста. Опис завдання — у ТЗ заняття.
+
+1. Скопіюй файл `.env.example` у `.env`: у ньому вже є адреса json-server.
+2. В окремому терміналі запусти сервер командою `npx json-server db.json`. Пости лежать у файлі `db.json`, і новий пост теж запишеться туди.
+3. Тип `Post` уже описано в `src/types/post.ts`, а функція `fetchPosts` уже є в `src/services/posts.ts`. Функцію `createPost` пишеш ти.
+4. Бібліотеки `react-hook-form`, `zod`, `@hookform/resolvers`, `usehooks-ts` і `json-server` уже встановлені.
