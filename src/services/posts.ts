@@ -15,3 +15,8 @@ export async function fetchPosts(): Promise<Post[]> {
 
 // TODO: напиши функцію createPost(post), яка приймає Omit<Post, "id">,
 // робить POST-запит на /posts і повертає створений пост (див. ТЗ)
+
+// Додаткове завдання.
+// TODO: напиши функцію updatePost(id, post), яка робить PATCH-запит на /posts/:id
+// і повертає оновлений пост, і функцію deletePost(id), яка робить DELETE-запит
+// на /posts/:id (див. ТЗ)
